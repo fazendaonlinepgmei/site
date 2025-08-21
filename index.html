@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <title>Choperia e Pizzaria La Bohemia de Itapira LTDA</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Informações públicas do CNPJ 58.836.362/0001-05 (Choperia e Pizzaria La Bohemia de Itapira LTDA) em uma única página com ações rápidas.">
+  <style>
+    :root{--bg:#f0f2f5;--card:#fff;--fg:#333;--accent:#c0392b;--btn:#e74c3c;--muted:#7f8c8d}
+    body{margin:0;font-family:sans-serif;background:var(--bg);color:var(--fg)}
+    header, footer{background:var(--accent);color:#fff;text-align:center;padding:1em}
+    .container{max-width:800px;margin:2em auto;padding:1em;background:var(--card);border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,0.1)}
+    h1,h2{color:var(--accent)}
+    table{width:100%;border-collapse:collapse;margin:1em 0}
+    td{padding:.5em;border-bottom:1px solid #ddd}
+    .btn{display:inline-block;margin:.5em;.5em;padding:.5em 1em;background:var(--btn);color:#fff;border:none;border-radius:4px;text-decoration:none;cursor:pointer}
+    .note{font-size:.8em;color:var(--muted)}
+  </style>
+  <script>
+    function toMaps(){
+      const q = encodeURIComponent('Rua Antonio Francisco Lisboa, 97, Nova Itapira, Itapira-SP');
+      window.open('https://maps.google.com/?q='+q,'_blank');
+    }
+    function emitirComprovante(){
+      window.open('https://solucoes.receita.fazenda.gov.br/Servicos/cnpjreva/Cnpjreva_Solicitacao.asp','_blank');
+    }
+    function printPage(){ window.print(); }
+    function share(){
+      if(navigator.share){
+        navigator.share({title:document.title,text:'Choperia e Pizzaria La Bohemia de Itapira LTDA',url:location.href});
+      } else alert('Compartilhamento não suportado.');
+    }
+  </script>
+</head>
+<body>
+  <header><h1>Choperia e Pizzaria La Bohemia de Itapira LTDA</h1></header>
+  <div class="container">
+    <h2>Dados Gerais</h2>
+    <table>
+      <tr><td><strong>CNPJ</strong></td><td>58.836.362/0001-05</td></tr>
+      <tr><td><strong>Razão Social</strong></td><td>Choperia e Pizzaria La Bohemia de Itapira LTDA</td></tr>
+      <tr><td><strong>Situação</strong></td><td>Ativa (desde 23/12/2000)</td></tr>
+      <tr><td><strong>Data de Abertura</strong></td><td>25/04/1988</td></tr>
+      <tr><td><strong>Natureza Jurídica</strong></td><td>Sociedade Empresária Limitada</td></tr>
+      <tr><td><strong>Porte</strong></td><td>Microempresa</td></tr>
+      <tr><td><strong>Capital Social</strong></td><td>R$ 5.000,00</td></tr>
+      <tr><td><strong>Regime</strong></td><td>Simples Nacional (desde 01/07/2007)</td></tr>
+      <tr><td><strong>Endereço</strong></td><td>Rua Antonio Francisco Lisboa, 97 — Nova Itapira, Itapira/SP — CEP 13.974-212</td></tr>
+      <tr><td><strong>Telefone</strong></td><td>(19) 3863-1789</td></tr>
+    </table>
+    <h2>Atividade Econômica</h2>
+    <p><strong>CNAE Principal:</strong> 56.11-2-01 – Restaurantes e similares</p>
+    <h2>Sócios</h2>
+    <ul>
+      <li>Hamilton Humberto Ribeiro — Sócio-Administrador (desde 12/04/1988)</li>
+      <li>Silvana Aparecida Bertini Ribeiro — Sócia (desde 25/04/2016)</li>
+    </ul>
+    <div>
+      <button class="btn" onclick="toMaps()">Como chegar</button>
+      <button class="btn" onclick="emitirComprovante()">Emitir Comprovante</button>
+      <button class="btn" onclick="share()">Compartilhar</button>
+      <button class="btn" onclick="printPage()">Imprimir</button>
+    </div>
+    <p class="note">
+      Fontes: CNPJ.biz — razão social, abertura, situação, CNAE, capital, sócios :contentReference[oaicite:0]{index=0}; CNPJá — telefone e regime tributário :contentReference[oaicite:1]{index=1}.
+    </p>
+  </div>
+  <footer><p>© <span id="y"></span> — Dados públicos. Sem vínculo com a empresa.</p></footer>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
